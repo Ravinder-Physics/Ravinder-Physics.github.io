@@ -1,2 +1,1 @@
-# Academic website
-Open index.html locally to preview. Upload index.html, style.css and script.js to the root of your GitHub Pages repository. Add your own portrait as portrait.jpg. Enable Pages from main / root. Edit index.html to add verified publications, email, and teaching materials. Add a public CV as cv.pdf and a link to it when ready. Do not publish private information.
+Upload index.html, style.css, script.js and portrait.jpg to the root of Ravinder-Physics.github.io. Enable Settings > Pages > Deploy from a branch > main > / (root). Review public contact information before uploading. Full CV intentionally omitted.
